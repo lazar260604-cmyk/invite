@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pozivnica</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#f2e9e4;
+font-family:serif;
+overflow:hidden;
+}
+
+.envelope{
+position:relative;
+width:300px;
+height:200px;
+background:#c9ada7;
+cursor:pointer;
+transition:1s;
+}
+
+.envelope:before{
+content:'';
+position:absolute;
+top:0;
+left:0;
+border-left:150px solid transparent;
+border-right:150px solid transparent;
+border-top:100px solid #9a8c98;
+transform-origin:top;
+transition:1s;
+}
+
+.paper{
+position:absolute;
+width:260px;
+height:180px;
+background:white;
+top:10px;
+left:20px;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:10px;
+box-sizing:border-box;
+transform:translateY(100%);
+transition:1s;
+}
+
+.open .paper{
+transform:translateY(-60%);
+}
+
+.open:before{
+transform:rotateX(180deg);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="envelope" onclick="this.classList.toggle('open')">
+<div class="paper">
+<div>
+
+<h2>POZVAN SI!</h2>
+
+<p>
+Subota, 15. Mart<br>
+20:00h<br>
+Novi Sad
+</p>
+
+<p>
+Radujemo se tvom dolasku!
+</p>
+
+</div>
+</div>
+</div>
+
+</body>
+</html>
